@@ -1,0 +1,54 @@
+# =========================
+# PyCharm / IDE
+# =========================
+.idea/
+*.iml
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+.env
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Video outputs (generated)
+# =========================
+*.avi
+*.mp4
+*.mov
+
+# =========================
+# Temporary / test files
+# =========================
+temp.py
+
+# =========================
+# Image datasets (OPTIONAL)
+# Comment OUT if you want to keep sample images
+# =========================
+# image/*.jpeg
+# image/*.jpg
+# image/*.png
+
+# =========================
+# Jupyter / misc
+# =========================
+.ipynb_checkpoints/
